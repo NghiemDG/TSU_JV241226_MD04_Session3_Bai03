@@ -42,7 +42,7 @@
                 <td>
                     <div class="action-buttons">
                         <a href="#" class="edit-btn">Chỉnh sửa</a>
-                        <a href="#" class="delete-btn">Xóa</a>
+                        <a onclick="return confirm('Bạn có chắc muốn xóa dự án ${pro.name} không')" href="/projects?action=delete&id=${pro.id}" class="delete-btn">Xóa</a>
                     </div>
                 </td>
             </tr>

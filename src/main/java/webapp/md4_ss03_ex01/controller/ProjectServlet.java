@@ -36,6 +36,9 @@ public class ProjectServlet extends HttpServlet {
             case "edit":
                 break;
             case "delete":
+                int deleteId = Integer.parseInt(req.getParameter("id"));
+                projectService.deleteProject(projectService.findById(deleteId));
+                resp.sendRedirect("/projects?action=list");
                 break;
             default:
                 break;

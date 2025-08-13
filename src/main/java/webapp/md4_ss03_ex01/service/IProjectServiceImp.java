@@ -38,4 +38,19 @@ public class IProjectServiceImp implements IProjectService {
     }
 
     ;
+
+    @Override
+    public void deleteProject(Project project) {
+        projects.remove(project);
+    }
+
+    @Override
+    public Project findById(int id) {
+        for (Project project : projects) {
+            if (project.getId() == id) {
+                return project;
+            }
+        }
+        return null;
+    }
 }

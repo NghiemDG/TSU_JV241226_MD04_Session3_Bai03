@@ -30,7 +30,6 @@
                     <p style="color: red">${error}</p>
                 </c:if>
             </div>
-
             <div class="form-group">
                 <label for="descriptions">Descriptions:</label>
                 <textarea id="descriptions" name="descriptions"></textarea>
